@@ -187,7 +187,7 @@ The suggested causes are standard oil analysis patterns for the maintenance team
 | JSON / mock REST API | Simulated laboratory data source |
 | Power Query | Data preparation within Power BI |
 | DAX | Measures and monitoring logic |
-| Power BI | Interactive reporting (in progress) |
+| Power BI | Interactive reporting |
 | GitHub | Version control, documentation, hosting the mock API |
 
 ## 10. How to Run

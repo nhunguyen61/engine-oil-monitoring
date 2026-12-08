@@ -8,7 +8,6 @@
 
 An end-to-end project that processes laboratory oil analysis data, flags results outside limits, detects unusual changes before they breach limits, and prepares the data for a Power BI condition monitoring dashboard.
 
-**Project status:** Python pipeline, Power Query preparation and initial DAX measures completed. Power BI dashboard in progress.
 
 > **Note:** All data in this project is **simulated**. No public oil analysis API exists, so `generator/generate_mock_api.py` creates a mock laboratory API with realistic data quality problems built in.
 
